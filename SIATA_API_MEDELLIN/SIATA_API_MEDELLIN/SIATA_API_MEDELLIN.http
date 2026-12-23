@@ -1,0 +1,6 @@
+@SIATA_API_MEDELLIN_HostAddress = http://localhost:5229
+
+GET {{SIATA_API_MEDELLIN_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

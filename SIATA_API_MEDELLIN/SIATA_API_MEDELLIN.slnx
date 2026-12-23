@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="siataMedellin.Aplicacion/siataMedellin.Aplicacion.csproj" />
+  <Project Path="siataMedellin.Dominio/siataMedellin.Dominio.csproj" />
+  <Project Path="siataMedellin.Infraestructura/siataMedellin.Infraestructura.csproj" />
+  <Project Path="SIATA_API_MEDELLIN/SIATA_API_MEDELLIN.csproj" />
+</Solution>
